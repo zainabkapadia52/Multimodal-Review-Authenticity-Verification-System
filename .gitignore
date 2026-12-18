@@ -2,3 +2,6 @@ venv/
 amazon/
 price-comparator/.venv
 Data/Reviews with images/Cell_Phones_and_Accessories_5.json.gz
+.DS_Store
+__MACOSX/
+__pycache__/
